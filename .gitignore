@@ -1,10 +1,11 @@
 node_modules/
 .env
 *.png
-gc-browser-data/*
-!gc-browser-data/Default/
-gc-browser-data/Default/*
-!gc-browser-data/Default/Cookies
-!gc-browser-data/Default/Local Storage/
-gc-browser-data/Default/Local Storage/*
-!gc-browser-data/Default/Local Storage/leveldb/
+.DS_Store
+
+# GameChanger session cookies & browser profile — SECRETS, never commit
+gc-cookies.json
+gc-browser-data/
+
+# Cloudflare Wrangler cache
+.wrangler/
